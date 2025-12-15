@@ -1,0 +1,119 @@
+body {
+    background-color: #FFD93D;
+ 
+}
+    
+
+/* The codes from box-sizing to footer are taken from W3schools:https://www.w3schools.com/css/css_website_layout.asp*/
+
+{
+  box-sizing: border-box;
+}
+
+
+header {
+  background-color: #f1f1f1;
+  text-align: center;
+  padding: 10px;
+  background-color: #4DD6C8;
+}
+
+nav ul {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #FF6F61;
+  
+}
+
+nav ul li a{
+    display: block;
+    color: #f1f1f1;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 35px;
+}
+
+nav ul li a: hover {
+       background-color: #ddddd;
+       color: black;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  padding: 20px;
+  gap: 30px;
+  height: 75vh;
+}
+
+.container > div {
+  margin: 10px;
+  
+}
+
+main, article {
+     font-size: 30px;     
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+
+}
+
+
+footer {
+  padding: 40px;
+  text-align: center;
+  font-size: 25px;
+  background-color:#4DD6C8;
+}
+
+.testimonials {
+          border: 2px ssolid;
+          border-radius: 10px;
+          padding: 10px;
+          margin-bottom: 10px;
+          background-color: #FF4F9A;
+}
+
+
+h1, h2{
+  text-align: center;
+  
+}
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.row {
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+  width: 100%;
+}
+
+
+img{
+   width: 400px;
+   height: 400px;
+}
+
+/* Code taken from W3schools: https://www.w3schools.com/css/tryit.asp?filename=trycss_buttons_group */
+
+.button {
+  background-color: #FF6F61;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 20px;
+  cursor: pointer;
+}
